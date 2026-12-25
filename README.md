@@ -26,3 +26,16 @@ Edit `message.json` and commit to `main`:
 1. Compile a new firmware with a higher `version` in `firmware/gameday-common.yaml`.
 2. Replace `firmware/apollo-pulse-m1-custom-ota.bin` and update `version`, `md5`, and `sha256` in `firmware/manifest.json`.
 3. Commit and push to `main`. The board checks every hour and installs automatically during its 3–5 AM local window (skipping live games, with ESP-IDF dual-partition rollback protection).
+
+## Christmas GIF Slides (v2026.12.9+)
+The board shows one of 5 two-panel Merry Christmas slides for 10 seconds every 75 seconds (start to start), cycling through all 5. Control it from `message.json` without reflashing:
+```json
+{
+  "christmas_gif": true,
+  "xmas_interval_s": 75,
+  "xmas_duration_s": 10
+}
+```
+- `"christmas_gif": false` stops the slides (missing key = on).
+- `xmas_interval_s` is clamped to 15-3600; `xmas_duration_s` to 3-60.
+- Changes apply on the next 15-minute poll.

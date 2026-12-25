@@ -4,5 +4,8 @@
   "header": "UNCLE DANIEL",
   "text": "",
   "color": "#FFD700",
-  "duration_sec": 12
+  "duration_sec": 12,
+  "christmas_gif": true,
+  "xmas_interval_s": 75,
+  "xmas_duration_s": 10
 }
