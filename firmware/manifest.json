@@ -1,6 +1,6 @@
 {
   "name": "DQ's Sports Ticker",
-  "version": "2026.12.9",
+  "version": "2026.12.10",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,9 +8,9 @@
       "chipFamily": "ESP32-S3",
       "ota": {
         "path": "apollo-pulse-m1-custom-ota.bin",
-        "md5": "06dfd5278ea739db17b3678493de213a",
-        "sha256": "0ebe73abd7038228c032cbe197042df4905f4695fa56c0f81c57eb176af5e473",
-        "summary": "Periodic Merry Christmas slides: 9 family GIFs + MERRY CHRISTMAS! panel in 5 two-panel slides, 10 s every 75 s, remotely controllable via message.json.",
+        "md5": "8dff75f8de97ea251a5639770a9f0139",
+        "sha256": "7a248cf5dbe19a60093dc39c72261e071493c91e92886510503f36dff09add68",
+        "summary": "Christmas slides now pair one family photo GIF with one of 10 Christmas pixel-art GIFs, alternating sides; photos cycle every 9 slides, pixel GIFs every 10. 10 s every 75 s, controllable via message.json.",
         "release_url": "https://github.com/crappyguy/dqs-sports-ticker-ota"
       }
     }
