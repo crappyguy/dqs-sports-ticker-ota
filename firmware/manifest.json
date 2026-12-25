@@ -1,6 +1,6 @@
 {
   "name": "Uncle Daniel's Super Gigante Deportes Ticker",
-  "version": "2026.12.11",
+  "version": "2026.12.12",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,9 +8,9 @@
       "chipFamily": "ESP32-S3",
       "ota": {
         "path": "apollo-pulse-m1-custom-ota.bin",
-        "md5": "22958f7b6ddf81680048b648eedbc9d7",
-        "sha256": "0de93a30e47d0ae952ba34f05d1bcc23ab8622d0aae8e2ccd57bc24d4a343de4",
-        "summary": "Renamed to Uncle Daniel's Super Gigante Deportes Ticker (boot splash, device page, manifest); setup hotspot is now 'Super Gigante Deportes' plus the panel suffix. Christmas slides unchanged: one family photo GIF + one Christmas pixel-art GIF, alternating sides, 10 s every 75 s, controllable via message.json.",
+        "md5": "e29e4193e895fb68157bf455ae1abdcf",
+        "sha256": "18c033b1ce355281a5314ea89eb92481fccad7157e5855a5afbdb8873cdc7ab3",
+        "summary": "Christmas rotation is now 11 slides: 10 family photo GIFs (incl. new GIF 11), each paired with one Christmas pixel-art GIF with alternating sides and shifting pairings, plus a full-width 128x64 animated California Capitol Christmas tree every 11th slide. 10 s every 75 s, controllable via message.json.",
         "release_url": "https://github.com/crappyguy/dqs-sports-ticker-ota"
       }
     }

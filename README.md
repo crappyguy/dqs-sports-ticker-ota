@@ -28,7 +28,7 @@ Edit `message.json` and commit to `main`:
 3. Commit and push to `main`. The board checks every hour and installs automatically during its 3–5 AM local window (skipping live games, with ESP-IDF dual-partition rollback protection).
 
 ## Christmas GIF Slides (v2026.12.9+)
-The board shows a two-panel Merry Christmas slide (v2026.12.10+: one family photo GIF + one Christmas pixel-art GIF, sides alternating) for 10 seconds every 75 seconds (start to start). Control it from `message.json` without reflashing:
+The board shows a two-panel Merry Christmas slide (v2026.12.10+: one family photo GIF + one Christmas pixel-art GIF, sides alternating; every 11th slide is the full-width 128x64 California Capitol Christmas tree) for 10 seconds every 75 seconds (start to start). Control it from `message.json` without reflashing:
 ```json
 {
   "christmas_gif": true,
