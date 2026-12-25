@@ -1,0 +1,18 @@
+{
+  "name": "DQ's Sports Ticker",
+  "version": "2026.12.8",
+  "home_assistant_domain": "esphome",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "ota": {
+        "path": "apollo-pulse-m1-custom-ota.bin",
+        "md5": "09a5bc28f13ef2ca0e2ae7f279632b82",
+        "sha256": "79dc8725de1dffd34d1c15c094218ee86f00ab0d07b557e51830384603a4fb76",
+        "summary": "Remote HTTPS OTA self-updates and hosted JSON remote announcement feed.",
+        "release_url": "https://github.com/crappyguy/dqs-sports-ticker-ota"
+      }
+    }
+  ]
+}
