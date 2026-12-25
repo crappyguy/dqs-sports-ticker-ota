@@ -1,4 +1,4 @@
-# DQ's Sports Ticker — Remote OTA & Message Feed
+# Uncle Daniel's Super Gigante Deportes Ticker — Remote OTA & Message Feed
 
 Hosted via GitHub Pages at `https://crappyguy.github.io/dqs-sports-ticker-ota/`.
 
@@ -39,3 +39,6 @@ The board shows a two-panel Merry Christmas slide (v2026.12.10+: one family phot
 - `"christmas_gif": false` stops the slides (missing key = on).
 - `xmas_interval_s` is clamped to 15-3600; `xmas_duration_s` to 3-60.
 - Changes apply on the next 15-minute poll.
+
+## Name (v2026.12.11)
+The board is **Uncle Daniel's Super Gigante Deportes Ticker**. Its Wi-Fi setup hotspot is the shorter **Super Gigante Deportes** plus the panel suffix (for example `Super Gigante Deportes d99bcc`), because a Wi-Fi name can be at most 32 bytes.
